@@ -3,6 +3,8 @@ SRC = hello.cpp
 
 CXX = g++
 
+all: $(OUTPUT)
+
 $(OUTPUT): $(SRC)
 	$(CXX) $(SRC) -o $(OUTPUT)
 

@@ -1,9 +1,10 @@
 #include <stdio.h>
 #include <iostream>
+#include <cstdlib>
 
 int main(int argc, char *argv[]){
   if((argc-1)!=1){
-    std::cout << "Número de parâmetros incorreto. Abortando prgorama." << std::endl;
+    std::cout << "Número de parâmetros incorreto. Abortando programa." << std::endl;
     return 0;
   }
 
